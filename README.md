@@ -115,6 +115,8 @@ types/next-auth.d.ts       # augment de tipos de sesión
 
 ## ☁️ Deploy
 
-Desplegado en Vercel con **Prisma Postgres**. Variables de entorno del proyecto: `DATABASE_URL`, `NEXTAUTH_SECRET`, `NEXTAUTH_URL` (y opcional `ANTHROPIC_API_KEY`). Las migraciones se aplican con `prisma migrate deploy` en el build.
+Desplegado en Vercel con **Neon (Serverless Postgres)** vía la integración de Storage de Vercel (que inyecta `DATABASE_URL`). Variables de entorno del proyecto: `DATABASE_URL`, `NEXTAUTH_SECRET`, `NEXTAUTH_URL` (y opcional `ANTHROPIC_API_KEY`). Las migraciones se aplicaron con `npm run db:deploy` (`prisma migrate deploy`) contra la base de producción.
 
-**URL:** _pendiente_
+**URL:** https://test-03-task-manager.vercel.app
+
+> Regístrate con cualquier email/contraseña (mín. 8 caracteres) para probar; los datos son privados por usuario.
